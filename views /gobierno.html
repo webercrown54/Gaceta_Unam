@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gobierno - Gaceta UNAM</title>
+    <link rel="stylesheet" href="../assets/css/index.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="gaceta-header">
+        <nav class="gaceta-nav">
+            <div class="gaceta-nav-container">
+                <a href="../index.html" class="gaceta-logo">Gaceta UNAM</a>
+                
+                <!-- Menu de escritorio -->
+                <ul class="gaceta-menu-desktop">
+                    <li><a href="../index.html" class="gaceta-menu-link">Inicio</a></li>
+                    <li><a href="comunidad.html" class="gaceta-menu-link">Comunidad</a></li>
+                    <li><a href="gobierno.html" class="gaceta-menu-link">Gobierno</a></li>
+                    <li><a href="genero.html" class="gaceta-menu-link">Género</a></li>
+                    <li><a href="deportes.html " class="gaceta-menu-link">Deportes</a></li>
+                </ul>
+
+                <!-- Menu de Boton -->
+                <button class="gaceta-menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Menu movil-->
+            <ul class="gaceta-menu-mobile" id="mobileMenu" style="display: none;">
+                <li><a href="../index.html" class="gaceta-menu-link">Inicio</a></li>
+                <li><a href="comunidad.html" class="gaceta-menu-link">Comunidad</a></li>
+                <li><a href="gobierno.html" class="gaceta-menu-link">Gobierno</a></li>
+                <li><a href="genero.html" class="gaceta-menu-link">Género</a></li>
+                <li><a href="deportes.html" class="gaceta-menu-link">Deportes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido -->
+    <main class="gaceta-section-page">
+        <!-- Hero Section -->
+        <div class="gaceta-section-hero">
+            <img
+                src="../assets/images/gobierno_unam.JPG"
+                alt="Gobierno UNAM"
+                class="gaceta-section-image"
+            />
+            <div class="gaceta-section-overlay">
+                <h1 class="gaceta-section-title">Gobierno</h1>
+                <p class="gaceta-section-subtitle">Información institucional y decisiones de gobierno universitario</p>
+            </div>
+        </div>
+
+        <!-- Articulos -->
+        <div class="gaceta-articles-container">
+            <h2 class="gaceta-articles-heading">Últimos Artículos</h2>
+            <div class="gaceta-articles-grid">
+                <!-- Articulo 1 -->
+                <article class="gaceta-article-card">
+                    <h3 class="gaceta-article-title">Generarán conocimiento sobre la biodiversidad agroalimentaria</h3>
+                    <span class="gaceta-article-date">16 de Octubre, 2025</span>
+                    <p class="gaceta-article-excerpt">La Subsecretaría de Inclusión Productiva y Desarrollo Rural y el Instituto de Biología trabajarán con cultivos tradicionales</p>
+                    <a href="https://www.gaceta.unam.mx/generaran-conocimiento-sobre-la-biodiversidad-agroalimentaria/" class="gaceta-article-link">Leer más →</a>
+                </article>
+
+                <!-- Articulo 2 -->
+                <article class="gaceta-article-card">
+                    <h3 class="gaceta-article-title">Impulsarán investigación y desarrollo tecnológico</h3>
+                    <span class="gaceta-article-date">16 de Octubre, 2025</span>
+                    <p class="gaceta-article-excerpt">Signan convenio con Ingenieros Civiles Asociados</p>
+                    <a href="https://www.gaceta.unam.mx/impulsaran-investigacion-y-desarrollo-tecnologico/" class="gaceta-article-link">Leer más →</a>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <script src="../script.js"></script>
+</body>
+</html>

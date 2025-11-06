@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deportes - Gaceta UNAM</title>
+    <link rel="stylesheet" href="../assets/css/index.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="gaceta-header">
+        <nav class="gaceta-nav">
+            <div class="gaceta-nav-container">
+                <a href="./index.html" class="gaceta-logo">Gaceta UNAM</a>
+                
+                <!-- Menu de Escritorio -->
+                <ul class="gaceta-menu-desktop">
+                    <li><a href="../index.html" class="gaceta-menu-link">Inicio</a></li>
+                    <li><a href="comunidad.html" class="gaceta-menu-link">Comunidad</a></li>
+                    <li><a href="gobierno.html" class="gaceta-menu-link">Gobierno</a></li>
+                    <li><a href="genero.html" class="gaceta-menu-link">Género</a></li>
+                    <li><a href="deportes.html" class="gaceta-menu-link">Deportes</a></li>
+                </ul>
+
+                <!-- Menu de Boton -->
+                <button class="gaceta-menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Menu movil -->
+            <ul class="gaceta-menu-mobile" id="mobileMenu" style="display: none;">
+                <li><a href="../index.html" class="gaceta-menu-link">Inicio</a></li>
+                <li><a href="../comunidad/index.html" class="gaceta-menu-link">Comunidad</a></li>
+                <li><a href="../gobierno/index.html" class="gaceta-menu-link">Gobierno</a></li>
+                <li><a href="../genero/index.html" class="gaceta-menu-link">Género</a></li>
+                <li><a href="index.html" class="gaceta-menu-link">Deportes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <!-- Contenido-->
+    <main class="gaceta-section-page">
+        <!-- Hero Section -->
+        <div class="gaceta-section-hero">
+            <img
+                src="../assets/images/deportes_unam.jpg"
+                alt="Deportes UNAM"
+                class="gaceta-section-image"
+            />
+            <div class="gaceta-section-overlay">
+                <h1 class="gaceta-section-title">Deportes</h1>
+                <p class="gaceta-section-subtitle">Logros deportivos y actividades atléticas universitarias</p>
+            </div>
+        </div>
+
+        <!-- Articulos -->
+        <div class="gaceta-articles-container">
+            <h2 class="gaceta-articles-heading">Últimos Artículos</h2>
+            <div class="gaceta-articles-grid">
+                <!-- Articulo 1 -->
+                <article class="gaceta-article-card">
+                    <h3 class="gaceta-article-title">Misael Ruiz, quinto lugar en ronda clasificatoria de paratiro con arco</h3>
+                    <span class="gaceta-article-date">13 de Octubre, 2025</span>
+                    <p class="gaceta-article-excerpt">El paratleta puma con discapacidad visual logró 461 puntos en la primera fase</p>
+                    <a href="https://www.gaceta.unam.mx/misael-ruiz-quinto-lugar-en-ronda-clasificatoria-de-paratiro-con-arco/" class="gaceta-article-link">Leer más →</a>
+                </article>
+
+                <!-- Articulo 2 -->
+                <article class="gaceta-article-card">
+                    <h3 class="gaceta-article-title">Triunfan en dos canchas: Pumas egresan de bachillerato</h3>
+                    <span class="gaceta-article-date">16 de Octubre, 2025</span>
+                    <p class="gaceta-article-excerpt">El Club Universidad Nacional reconoció el logro académico de una jugadora y once jugadores de fuerzas básicas</p>
+                    <a href="https://www.gaceta.unam.mx/triunfan-en-dos-canchas-pumas-egresan-de-bachillerato/" class="gaceta-article-link">Leer más →</a>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <script src="../index.js"></script>
+</body>
+</html>

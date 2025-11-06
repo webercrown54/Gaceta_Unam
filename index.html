@@ -1,0 +1,137 @@
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaceta UNAM</title>
+    <link rel="stylesheet" href="assets/css/index.css">
+</head>
+<body>
+    <!-- encabezado-->
+    <header class="gaceta-header">
+        <nav class="gaceta-nav">
+            <div class="gaceta-nav-container">
+                <a href="index.html" class="gaceta-logo">Gaceta UNAM</a>
+                
+                <!-- Menu -->
+                <ul class="gaceta-menu-desktop">
+                    <li><a href="index.html" class="gaceta-menu-link">Inicio</a></li>
+                    <li><a href="./views /comunidad.html" class="gaceta-menu-link">Comunidad</a></li>
+                    <li><a href="./views /gobierno.html" class="gaceta-menu-link">Gobierno</a></li>
+                    <li><a href="./views /genero.html" class="gaceta-menu-link">Género</a></li>
+                    <li><a href="./views /deportes.html" class="gaceta-menu-link">Deportes</a></li>
+                </ul>
+
+                <!-- boton -->
+                <button class="gaceta-menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!--menu movil -->
+            <ul class="gaceta-menu-mobile" id="mobileMenu" style="display: none;">
+                <li><a href="index.html" class="gaceta-menu-link">Inicio</a></li>
+                <li><a href="./views /comunidad.html" class="gaceta-menu-link">Comunidad</a></li>
+                <li><a href="./views /gobierno.html" class="gaceta-menu-link">Gobierno</a></li>
+                <li><a href="./views /genero.html" class="gaceta-menu-link">Género</a></li>
+                <li><a href="./views /deportes.html" class="gaceta-menu-link">Deportes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+     <!-- Contenido -->
+    <main class="gaceta-section-page">
+        <!-- Hero Section -->
+        <div class="gaceta-section-hero">
+            <img
+                src="assets/images/cu.jpg"
+                alt="CIUDAD UNIVERITARIA UNAM"
+                class="gaceta-section-image"
+            />
+            <div class="gaceta-section-overlay">
+                <h1 class="gaceta-section-title">Bienvenido a la Gaceta UNAM</h1>
+                <p class="gaceta-section-subtitle">La voz oficial de la Universidad Nacional Autónoma de México. Mantente informado sobre las noticias, eventos y logros de nuestra comunidad universitaria.
+                </p>
+            </div>
+        </div>
+
+        <!-- secciones -->
+        <section class="gaceta-sections">
+            <div class="gaceta-sections-container">
+                <h2 class="gaceta-sections-heading">Explora Nuestras Secciones</h2>
+                <div class="gaceta-sections-grid">
+                    <!-- Comunidad -->
+                    <a href="./views /comunidad.html" class="gaceta-section-card">
+                        <div class="gaceta-section-image-wrapper">
+                            <img 
+                                src="./assets/images/comunidad.jpg" 
+                                alt="Comunidad"
+                                class="gaceta-section-card-image"
+                            />
+                        </div>
+                        <div class="gaceta-section-card-content">
+                            <h3 class="gaceta-section-card-title">Comunidad</h3>
+                            <p class="gaceta-section-card-description">Noticias sobre eventos, logros y actividades de estudiantes, profesores y personal de la UNAM. Conoce las historias que conforman nuestra vida universitaria.</p>
+                            <span class="gaceta-section-card-link">Explorar sección →</span>
+                        </div>
+                    </a>
+
+                    <!-- Gobierno -->
+                    <a href="./views /gobierno.html" class="gaceta-section-card">
+                        <div class="gaceta-section-image-wrapper">
+                            <img 
+                                src="./assets/images/gobierno.jpg" 
+                                alt="Gobierno"
+                                class="gaceta-section-card-image"
+                            />
+                        </div>
+                        <div class="gaceta-section-card-content">
+                            <h3 class="gaceta-section-card-title">Gobierno</h3>
+                            <p class="gaceta-section-card-description">Información sobre decisiones institucionales, políticas universitarias y acciones del gobierno de la UNAM. Mantente informado sobre la gestión universitaria.</p>
+                            <span class="gaceta-section-card-link">Explorar sección →</span>
+                        </div>
+                    </a>
+
+                    <!-- Género -->
+                    <a href="./views /genero.html" class="gaceta-section-card">
+                        <div class="gaceta-section-image-wrapper">
+                            <img 
+                                src="./assets/images/genero.jpeg" 
+                                alt="Género"
+                                class="gaceta-section-card-image"
+                            />
+                        </div>
+                        <div class="gaceta-section-card-content">
+                            <h3 class="gaceta-section-card-title">Género</h3>
+                            <p class="gaceta-section-card-description">Cobertura de temas relacionados con equidad de género, diversidad e inclusión en la universidad. Promoviendo una comunidad universitaria más igualitaria.</p>
+                            <span class="gaceta-section-card-link">Explorar sección →</span>
+                        </div>
+                    </a>
+
+                    <!-- Deportes -->
+                    <a href="./views /deportes.html" class="gaceta-section-card">
+                        <div class="gaceta-section-image-wrapper">
+                            <img 
+                                src="./assets/images/deportes.jpg" 
+                                alt="Deportes"
+                                class="gaceta-section-card-image"
+                            />
+                        </div>
+                        <div class="gaceta-section-card-content">
+                            <h3 class="gaceta-section-card-title">Deportes</h3>
+                            <p class="gaceta-section-card-description">Resultados deportivos, competencias universitarias y logros de atletas Pumas. Celebra las victorias y el espíritu deportivo de la UNAM.</p>
+                            <span class="gaceta-section-card-link">Explorar sección →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="views /index.js"></script>
+</body>
+</html>

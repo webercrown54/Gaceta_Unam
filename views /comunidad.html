@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad - Gaceta UNAM</title>
+    <link rel="stylesheet" href="../assets/css/index.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="gaceta-header">
+        <nav class="gaceta-nav">
+            <div class="gaceta-nav-container">
+                <a href="../index.html" class="gaceta-logo">Gaceta UNAM</a>
+                
+                <!-- Menu de Escritorio-->
+                <ul class="gaceta-menu-desktop">
+                    <li><a href="../index.html" class="gaceta-menu-link">Inicio</a></li>
+                    <li><a href="comunidad.html" class="gaceta-menu-link">Comunidad</a></li>
+                    <li><a href="gobierno.html" class="gaceta-menu-link">Gobierno</a></li>
+                    <li><a href="genero.html" class="gaceta-menu-link">Género</a></li>
+                    <li><a href="deportes.html" class="gaceta-menu-link">Deportes</a></li>
+                </ul>
+
+                <!-- Boton de Menu -->
+                <button class="gaceta-menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Menu Movil-->
+            <ul class="gaceta-menu-mobile" id="mobileMenu" style="display: none;">
+                <li><a href="../index.html" class="gaceta-menu-link">Inicio</a></li>
+                <li><a href="index.html" class="gaceta-menu-link">Comunidad</a></li>
+                <li><a href="gobierno.html" class="gaceta-menu-link">Gobierno</a></li>
+                <li><a href="genero.html" class="gaceta-menu-link">Género</a></li>
+                <li><a href="deportes.html" class="gaceta-menu-link">Deportes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- cotenido -->
+    <main class="gaceta-section-page">
+        <!-- Hero Section -->
+        <div class="gaceta-section-hero">
+            <img
+                src="../assets/images/alumnos.jpg"
+                alt="Comunidad UNAM"
+                class="gaceta-section-image"
+            />
+            <div class="gaceta-section-overlay">
+                <h1 class="gaceta-section-title">Comunidad</h1>
+                <p class="gaceta-section-subtitle">Noticias y eventos de la comunidad universitaria</p>
+            </div>
+        </div>
+
+        <!-- Articulos -->
+        <div class="gaceta-articles-container">
+            <h2 class="gaceta-articles-heading">Últimos Artículos</h2>
+            <div class="gaceta-articles-grid">
+                <!-- Articulo 1 -->
+                <article class="gaceta-article-card">
+                    <h3 class="gaceta-article-title">Presentan Programa Universitario de Cuidado y Apoyo para la Salud Mental</h3>
+                    <span class="gaceta-article-date">16 de Octubre, 2025</span>
+                    <p class="gaceta-article-excerpt">Retoma los esfuerzos realizados para atender conductas y trastornos que afectan el desempeño académico de los estudiantes</p>
+                    <a href="https://www.gaceta.unam.mx/presentan-programa-universitario-de-cuidado-y-apoyo-para-la-salud-mental/" class="gaceta-article-link">Leer más →</a>
+                </article>
+
+                <!-- Articulo 2 -->
+                <article class="gaceta-article-card">
+                    <h3 class="gaceta-article-title">Comparten experiencias innovadoras en la evaluación del aprendizaje</h3>
+                    <span class="gaceta-article-date">16 de Octubre, 2025</span>
+                    <p class="gaceta-article-excerpt">Una de las preocupaciones del profesorado es que alumnas y alumnos hagan trampa con el uso de la inteligencia artificial</p>
+                    <a href="https://www.gaceta.unam.mx/estudian-nuevas-formas-de-evaluacion-educativa/" class="gaceta-article-link">Leer más →</a>
+                </article>
+
+                
+            </div>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
