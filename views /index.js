@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', function() {
     const menuToggle = document.getElementById('menuToggle');
     const mobileMenu = document.getElementById('mobileMenu');
-    const menuIcon = document.getElementById('menuIcon');
+    const menuIcon = documents.getElementById('menuIcon');
     
     if (menuToggle && mobileMenu) {
         menuToggle.addEventListener('click', function() {
